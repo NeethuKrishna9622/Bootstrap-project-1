@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choco Delight-Kitkat</title>
+    <link rel="stylesheet" href="darkc.css">
+    <link rel="icon" href="Logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+     <style>
+        #header{
+            background-color: #3d2b1f;
+            position: sticky;
+            top: 0%;
+            z-index: 10;
+        }
+        #h3_nav{
+            color: wheat;
+            position: relative;
+            top: 20px;
+            right: 200px;
+        }
+        #a_nav{
+            color: wheat;
+        }
+        #a_nav:hover{
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 2px;
+        }
+        #nav_wislist{
+            height: 30px;
+            width: 30px;
+            color: wheat;
+            position: relative;
+            top: 22px;
+            left: -12px;
+        }
+        #carticon{
+            color: rgb(238, 209, 156);
+            height: 30px;
+            width: 30px;
+            position: relative;
+            top: 22px;
+            left: 40px;
+        }
+        #main1{
+            position: relative;
+            top: 20px;
+        }
+        #img_main1{
+            height: 250px;
+            width: 248px;
+        }
+        #div1_main1{
+            display: flex;
+            justify-content: space-evenly;
+            position: relative;
+            top: 20px;
+        }
+        #card_main1{
+            height: 400px;
+            width: 250px;
+        }
+        #card_main1:hover{
+            border-color: rgb(104, 100, 100);
+        }
+        #div2_main1{
+            display: flex;
+            justify-content: space-evenly;
+            position: relative;
+            top: 60px;
+        }
+        #card_p1{
+            font-family: 'Courier New', Courier, monospace;
+        }
+        #div3_main1{
+            display: flex;
+            justify-content: space-evenly;
+            position: relative;
+            top: 100px;
+        }
+        #div4_main1{
+            display: flex;
+            justify-content: space-evenly;
+            position: relative;
+            top: 140px;
+        }
+        footer{
+            background-color: #3d2b1f;
+            position: relative;
+            top: 200px;
+            justify-content: space-evenly;
+        }
+        #h5_footer{
+            color: wheat;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        #a_footer{
+            color: wheat;
+            text-decoration: none;
+        }
+        #a_footer:hover{
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav justify-content-center" id="header" style="height: 80px; font-size: larger;">
+        <h3 id="h3_nav">CHOCO DELIGHT</h3>
+        <a id="a_nav" class="nav-link dropdown-toggle pt-4 me-4" data-bs-toggle="dropdown" href="#"><b>Shop all</b></a>
+        <ul class="dropdown-menu">
+        <li><a href="file:///C:/Users/neeth/.vscode/Bootstrap/darkchocolate.html" class="dropdown-item text-dark">Dark Chocolate</a></li>
+        <li><a href="file:///C:/Users/neeth/.vscode/Bootstrap/whitechoco.html" class="dropdown-item text-dark">White Chocolate</a></li>
+        <li><a href="file:///C:/Users/neeth/.vscode/Bootstrap/milkchoco.html" class="dropdown-item text-dark">Milk Chocolate</a></li>
+        <li><a href="file:///C:/Users/neeth/.vscode/Bootstrap/plainchoco.html" class="dropdown-item text-dark">Plain Chocolate</a></li>
+        </ul>
+        <a id="a_nav" href="file:///C:/Users/neeth/.vscode/Bootstrap/ChocoDelight.html" class="nav-link pt-4 me-4"><b>Home</b></a>
+        <a id="a_nav" href="file:///C:/Users/neeth/.vscode/Bootstrap/Aboutus.html" class="nav-link pt-4 me-4"><b>About us</b></a>
+        <a id="a_nav" href="file:///C:/Users/neeth/.vscode/Bootstrap/contact.html" class="nav-link pt-4 me-4"><b>Contact us</b></a>
+        <a href="file:///C:/Users/neeth/.vscode/Bootstrap/wishlist.html"><svg id="nav_wislist" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart-fill" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314"/>
+        </svg></a> <span id="count_wishlist" style="color: wheat;">0</span>
+        <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Cart.html"><svg id="carticon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+            <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+        </svg></a> <span id="count_cart" style="color: wheat;">0</span>
+    </nav>
+    <hr>
+    <main id="main">
+        <img src="https://i.pinimg.com/736x/16/0a/42/160a42d34dcf41dea93b45a48aa4d06a.jpg" alt="Chocolate Banner" height="500px" width="100%" class="pt-0" style="position: relative; bottom: 17px;">
+    </main>
+    <main id="main1">
+        <div id="div1_main1">
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/79/d9/b4/79d9b4c2391c36df0b901829dae59d91.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Nestle Kitkat</b></p>
+                    <p class="card_text text-danger"><b>Rs.39</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success px-2 py-1">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/1f/04/ac/1f04ac5f1c6d914fc1e3dd0a13ff2361.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Dark</b></p>
+                    <p class="card_text text-danger"><b>Rs.49</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/736x/18/16/a3/1816a3e221dbccc1db1503c360465dba.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat White</b></p>
+                    <p class="card_text text-danger"><b>Rs.49</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/736x/3d/0d/10/3d0d10284637b83761a95456afdf5b94.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Salted Caramel</b></p>
+                    <p class="card_text text-danger"><b>Rs.49</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+        </div>
+        <div id="div2_main1">
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/fa/19/14/fa1914b063bd686da073f81bdea3abee.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Double Chocolate</b></p>
+                    <p class="card_text text-danger"><b>Rs.99</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/b8/3b/c2/b83bc25a1b2179848cef33ec410adf87.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Classic Unique</b></p>
+                    <p class="card_text text-danger"><b>Rs.99</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/736x/4b/48/ae/4b48aefb83533e384ea63bfbdbdfaf4f.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Gold</b></p>
+                    <p class="card_text text-danger"><b>Rs.99</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/7c/37/52/7c37526600845c9a401db36b9b8fc526.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Neapolitan</b></p>
+                    <p class="card_text text-danger"><b>Rs.99</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+        </div>
+        <div id="div3_main1">
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/736x/75/b9/b6/75b9b64028920229a097f57edced13da.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Professional</b></p>
+                    <p class="card_text text-danger"><b>Rs.99</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/bf/f2/34/bff2347f24ef41ead2fea7eb9c8a3adc.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Dessert Delight</b></p>
+                    <p class="card_text text-danger"><b>Rs.179</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/f9/69/54/f9695473608409efbb041df426b474fd.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Mint Cookies and Cream</b></p>
+                    <p class="card_text text-danger"><b>Rs.179</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/c6/7d/b1/c67db119654997361e93813bd0b2a870.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Double Cookies and Cream</b></p>
+                    <p class="card_text text-danger"><b>Rs.179</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+        </div>
+        <div id="div4_main1">
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/3b/ff/37/3bff37f8e17be7e2bedd48661d9ea784.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Collision</b></p>
+                    <p class="card_text text-danger"><b>Rs.139</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/736x/cd/30/db/cd30dbb4a6faa5d598370bb38f67ab4e.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Coconut</b></p>
+                    <p class="card_text text-danger"><b>Rs.129</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/736x/cf/c7/81/cfc7817f074c8feb45220ac20cef7226.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Lemon</b></p>
+                    <p class="card_text text-danger"><b>Rs.129</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+            <div id="card_main1" class="card">
+                <img id="img_main1" src="https://i.pinimg.com/1200x/12/e8/57/12e857a93fc4cbd148af6ff5bfa5b686.jpg" alt="">
+                <div class="card_body">
+                    <svg id="whishlist" onclick="toggleHeart(this)" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                        <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                    </svg>
+                    <p id="card_p1" class="card-title text-secondary"><b>NESTLE</b></p>
+                    <p class="card-title"><b>Kitkat Haselnut</b></p>
+                    <p class="card_text text-danger"><b>Rs.129</b></p>
+                    <a href="file:///C:/Users/neeth/.vscode/Bootstrap/Buynow.html" class="btn btn-outline-success">Buy now</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="d-flex">
+        <div>
+        <h5 id="h5_footer">Company</h5>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/ChocoDelight.html"></a>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/Aboutus.html" class="d-flex">About us</a>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/contact.html">Contact us</a>
+        </div>
+        <div>
+        <h5 id="h5_footer">Shop</h5>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/darkchocolate.html" class="d-flex">Dark Chocolate</a>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/whitechoco.html" class="d-flex">White Chocolate</a>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/milkchoco.html" class="d-flex">Milk Chocolate</a>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/plainchoco.html" class="d-flex">Plain Chocolate</a>
+        </div>
+        <div>
+        <h5 id="h5_footer">Terms & Condition</h5>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/Deliverypolicy.html" class="d-flex">Delivery Policy</a>
+        <a id="a_footer" href="file:///C:/Users/neeth/.vscode/Bootstrap/Returns.html" class="d-flex">Returns & Refunds Policy</a>
+        </div>
+    </footer>
+</body>
+</html>

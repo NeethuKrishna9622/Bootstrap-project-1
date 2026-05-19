@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wishlist Notification</title>
+</head>
+<body>
+
+<!-- ❤️ Navbar with count -->
+<div style="padding:10px; border-bottom:1px solid black;">
+    <a href="wishlist.html" style="text-decoration:none; font-size:20px;">
+        ❤️ Wishlist (<span id="count">0</span>)
+    </a>
+</div>
+
+<h2>Products</h2>
+
+<!-- 🛍️ Product 1 -->
+<div class="card">
+    <h3 class="item-name">Chocolate</h3>
+    <span onclick="addToWishlist(this)" style="cursor:pointer; font-size:20px;">🤍</span>
+</div>
+
+<!-- 🛍️ Product 2 -->
+<div class="card">
+    <h3 class="item-name">Ice Cream</h3>
+    <span onclick="addToWishlist(this)" style="cursor:pointer; font-size:20px;">🤍</span>
+</div>
+
+<!-- 🛍️ Product 3 -->
+<div class="card">
+    <h3 class="item-name">Cake</h3>
+    <span onclick="addToWishlist(this)" style="cursor:pointer; font-size:20px;">🤍</span>
+</div>
+
+<script>
+
+// 👉 Load count when page opens
+window.onload = function () {
+    updateCount();
+};
+
+function addToWishlist(element) {
+
+    let itemName = element.parentElement.querySelector(".item-name").innerText;
+
+    let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    if (element.innerText === "🤍") {
+        element.innerText = "❤️";
+
+        if (!wishlist.includes(itemName)) {
+            wishlist.push(itemName);
+        }
+
+    } else {
+        element.innerText = "🤍";
+
+        wishlist = wishlist.filter(item => item !== itemName);
+    }
+
+    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+
+    // 👉 Update notification count
+    updateCount();
+}
+
+// 👉 Function to update count
+function updateCount() {
+    let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+    document.getElementById("count").innerText = wishlist.length;
+}
+
+</script>
+
+</body>
+</html>
